@@ -16,7 +16,7 @@ The analysis also includes a subgroup evaluation and a missing-imaging simulatio
 | File | Contents |
 |---|---|
 | `dineshkumar_deepthi_module11_assignment.ipynb` | Completed, fully executed notebook (Parts A–D) |
-| `Module11_report.pdf` | 4-page report (Part E) with the scoreboard figure |
+| `Module11_report.pdf` | 5-page report with analysis and interpretation |
 | `scoreboard.png` | Test-AUC scoreboard, saved by the notebook |
 
 ## Data
