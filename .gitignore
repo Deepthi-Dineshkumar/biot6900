@@ -13,3 +13,4 @@ Neo4j-*.txt
 
 # Notebook checkpoints
 .ipynb_checkpoints/
+.ipynb_checkpoints/
