@@ -1,0 +1,7 @@
+data/raw/
+data/interim/
+data/processed/
+logs/
+*.h5ad
+.ipynb_checkpoints/
+__pycache__/
