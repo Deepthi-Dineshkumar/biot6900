@@ -1,0 +1,4 @@
+model,HR,95% CI,p
+high vs not-high,1.51,0.93-2.48,0.099
+continuous (per 1 unit),1.25,0.96-1.64,0.1029
+"continuous, adjusted for purity + CIN",1.27,0.96-1.69,0.0909

@@ -1,0 +1,16 @@
+gene,tumour vs normal,HR per SD,p
+FN1,up in tumour,1.51,0.003
+KRT19,up in tumour,1.4,0.021
+COL11A1,up in tumour,1.36,0.015
+MUC16,up in tumour,1.19,0.162
+CEL,down in tumour,1.03,0.823
+XDH,up in tumour,1.0,0.971
+NPTX2,down in tumour,0.99,0.908
+MUC5B,up in tumour,0.98,0.865
+BRSK2,down in tumour,0.92,0.489
+LAMC3,down in tumour,0.91,0.438
+CFTR,down in tumour,0.9,0.448
+LRP1B,down in tumour,0.89,0.4
+ACADL,down in tumour,0.86,0.271
+NOS1,down in tumour,0.83,0.127
+EPS8L3,up in tumour,0.68,0.001

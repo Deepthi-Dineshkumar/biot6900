@@ -1,0 +1,4 @@
+cut (quantile),flagged %,log-rank p,sens. for 12-mo death,spec.,status
+0.5,49,0.742,0.52,0.52,post-hoc
+0.67,34,0.0963,0.48,0.71,PRE-SPECIFIED
+0.75,25,0.0012,0.41,0.81,post-hoc

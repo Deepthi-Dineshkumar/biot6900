@@ -1,0 +1,9 @@
+enrolled population,scenario,fraction eligible,event rate,HR,events,randomised N,screened N
+all-comers,prognostic only (HR unchanged),1.0,0.7,0.75,380,603,603
+all-comers,predictive (hypothetical: benefit concentrates),1.0,0.7,0.75,380,603,603
+top 1/2,prognostic only (HR unchanged),0.5,0.69,0.75,380,613,1226
+top 1/2,predictive (hypothetical: benefit concentrates),0.5,0.69,0.65,170,274,547
+top 1/3 (our cut),prognostic only (HR unchanged),0.33,0.79,0.75,380,536,1608
+top 1/3 (our cut),predictive (hypothetical: benefit concentrates),0.33,0.79,0.65,170,239,717
+top 1/4,prognostic only (HR unchanged),0.25,0.9,0.75,380,470,1878
+top 1/4,predictive (hypothetical: benefit concentrates),0.25,0.9,0.65,170,210,838
