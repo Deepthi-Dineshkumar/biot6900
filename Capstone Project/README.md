@@ -15,7 +15,7 @@ persisters are not the cells that survive therapy.
 No cluster, no GPU, no 17 GB download.
 
 ```bash
-git clone <REPO_URL> && cd <REPO_NAME>
+git clone https://github.com/Deepthi-Dineshkumar/biot6900.git && cd biot6900/"Capstone Project"
 python -m venv .venv && source .venv/bin/activate     # Python 3.11
 pip install -r requirements.txt
 jupyter lab notebooks/
