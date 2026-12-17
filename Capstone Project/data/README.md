@@ -1,8 +1,6 @@
 # Data access
 
-Nothing in this directory is tracked by git. Every input is public; none needs
-an application or a data-use agreement. **You do not need any of it to
-reproduce the results** — see the root `README.md` for why.
+This directory contains files that are not tracked by Git. All input datasets are publicly available and do not require an application or data-use agreement. **These files are optional and are not required to reproduce the reported results.** For more details, see the root `README.md`.
 
 ## What is in the repository, and what is not
 
