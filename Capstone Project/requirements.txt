@@ -1,0 +1,15 @@
+# ---------------------------------------------------------------------------
+# Tier 1 - NOTEBOOKS ONLY.
+# Installing just these is enough to run every notebook in notebooks/ and
+# reproduce every number in the report from the deposited tables.
+#   python -m venv .venv && source .venv/bin/activate
+#   pip install -r requirements.txt
+# Verified on Python 3.11 with exactly these versions.
+# ---------------------------------------------------------------------------
+numpy==2.5.4
+pandas==3.0.6
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+jupyterlab==4.4.9
+nbformat==5.11.1

@@ -1,0 +1,19 @@
+# ---------------------------------------------------------------------------
+# Tier 2 - FULL PIPELINE, for re-running scripts/ from the raw GEO data.
+# Needs a compute node with >=64 GB RAM; scVI training takes ~1 h on CPU.
+# Not required to reproduce the results - see requirements.txt for that.
+# Versions are those actually used on Northeastern's Explorer cluster.
+#   conda env create -f environment.yml
+# ---------------------------------------------------------------------------
+-r requirements.txt
+scanpy==1.11.5
+anndata==0.12.19
+scvi-tools==1.4.2
+torch==2.6.0
+harmonypy==2.1.0
+leidenalg==0.12.0
+python-igraph==1.0.0
+liana==1.10.0
+xgboost==3.2.0
+shap==0.51.0
+openpyxl==3.1.5

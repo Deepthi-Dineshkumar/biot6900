@@ -1,0 +1,19 @@
+# Large binaries — regenerable from scripts/ + the sources in data/README.md
+data/raw/
+*.h5ad
+*.h5ad.gz
+processed/
+scvi_model/
+logs/
+*.parquet
+*.csv.gz
+
+# Synthetic fallback is generated on demand, never committed
+results/tables_synthetic/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store

@@ -1,0 +1,13 @@
+{
+  "n_cells": 64507,
+  "n_genes": 2000,
+  "n_patients": 38,
+  "auc_grouped_cell": 0.6861478392214992,
+  "auc_naive_cell": 0.998394853339059,
+  "leakage_inflation": 0.31224701411755973,
+  "auc_patient": 0.8361111111111111,
+  "null_auc_mean": 0.45176511546804166,
+  "null_auc_max": 0.6431405218824452,
+  "empirical_p": 0.09090909090909091,
+  "attribution_method": "shap"
+}
