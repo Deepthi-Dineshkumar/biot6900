@@ -2,11 +2,7 @@
 
 BIOT 6900 capstone · Deepthi Dineshkumar · M.S. Bioinformatics, Northeastern University
 
-The neural-like progenitor (NRP) state that expands in pancreatic cancer after
-chemoradiation is **not** an instance of the pan-cancer drug-tolerant persister
-program. PDAC does carry a persister-like compartment — the basaloid cells — but
-those do not expand after treatment. The cells that look like cross-cancer
-persisters are not the cells that survive therapy.
+The neural-like progenitor (NRP) state that increases in pancreatic cancer after chemoradiation is different from the pan-cancer drug-tolerant persister program. Although PDAC contains a persister-like cell population called basaloid cells, these cells do not increase after treatment, meaning that the cells resembling persisters across other cancers are not necessarily the ones that survive therapy.
 
 ---
 
@@ -46,11 +42,6 @@ So the repository is split in two:
 scripts/     heavy compute, SLURM-submittable, writes results/tables/
 notebooks/   load those tables, recompute every statistic, make the figures
 ```
-
-`results/tables/` is the handoff, and it is in git (~1 MB). Every number in the
-report is recomputed in a notebook from those tables — not read out of them —
-so the chain from deposited data to published claim is visible and checkable.
-
 The scripts are fully runnable; `data/README.md` documents every download, and a
 labelled synthetic fallback covers the case where the real tables are
 unavailable.
